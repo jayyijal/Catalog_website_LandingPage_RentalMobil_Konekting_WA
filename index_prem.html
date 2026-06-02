@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Name Rental</title>
+  <link rel="icon" href="Image/IMG_6709_NoBG.PNG" type="image/png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style-prem.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+<nav>
+    <div class="logo">A1 Rent Car</div>
+
+    <!-- 1. Tambahkan Tombol Hamburger Premium Ini -->
+    <button class="hamburger-btn" id="hamburgerBtn">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <!-- 2. Tambahkan id="navRight" di div ini -->
+    <div class="nav-right" id="navRight">
+      <div class="nav-menu">
+        <a href="#">Home</a>
+        <a href="#armada">Armada</a>
+        <a href="#layanan">Services</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontak">Locations</a>
+      </div>
+      
+      <!-- Tombol CTA Navigasi (Kalau ada) -->
+      <div class="nav-controls">
+        <a href="#armada" class="btn-hero" style="padding: 10px 20px; font-size: 14px;">Book Now</a>
+      </div>
+    </div>
+  </nav>
+  <!-- Hero -->
+  <section class="hero fade-in">
+
+   <div class="hero-text">
+
+      <h1>Sewa Mobil Terpercaya di ______</h1>
+
+      <ul class="hero-features">
+        <li>✅ Mulai Rp250.000 / Hari</li>
+        <li>✅ Unit Bersih & Terawat</li>
+        <li>✅ Antar Jemput Mobil Gratis</li>
+        <li>✅ Fast Response 24 Jam</li>
+      </ul>
+
+      <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil"
+         target="_blank"
+         class="btn-hero">
+         Booking Sekarang
+      </a>
+
+      <div class="hero-stats">
+        <span>⭐ 500+ Pelanggan</span>
+        <span>🚗 10+ Armada</span>
+        <span>📍 Tasikmalaya</span>
+      </div>
+
+    </div>
+    <div class="hero-slider">
+
+      <img id="slider"
+      src="Image/Toyota-Fortuner no Background.png"
+      alt="mobil">
+
+    </div>
+
+  </section>
+
+  <!-- Services -->
+
+<!-- Bagian Armada (Desain Premium) -->
+  <section class="armada fade-in" id="armada">
+    
+    <!-- Header & Filter -->
+    <div class="armada-header">
+      <div class="armada-title">
+        <h2>Armada Kami</h2>
+        <p>Pilih kendaraan terbaik sesuai kebutuhan perjalanan Anda.</p>
+      </div>
+<div class="armada-filter">
+      <!-- Tambahkan class 'filter-btn' dan 'data-filter' -->
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="city car">City Car</button>
+      <button class="filter-btn" data-filter="suv">SUV</button>
+      <button class="filter-btn" data-filter="mpv">MPV</button>
+      <button class="filter-btn" data-filter="GROUP">GROUP</button>
+    </div>
+    </div>
+    
+    <!-- Daftar Mobil -->
+    <div class="car-container">
+      
+      <!-- Mobil 1: Brio -->
+      <div class="car-card" data-category="city car">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Brio Lemn.png" alt="Honda Brio">
+        </div>
+        <div class="car-info">
+          <span class="category">CITY CAR</span>
+          <h3>Honda Brio</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 4</li>
+            <li><i class="fa-solid fa-gear"></i> AT</li>
+            <li><i class="fa-solid fa-calendar"></i> 2025</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Rp350k/24h</span>
+              <span class="new-price">Rp250k<span>/12h</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobil 2: Innova -->
+      <div class="car-card" data-category="mpv">
+        <div class="status-dot"></div> <!-- Tambahan class 'offline' jika mau warna abu-abu -->
+        <div class="img-box">
+          <img src="Image/Innova.avif" alt="Toyota Innova">
+        </div>
+
+        <div class="car-info">
+          <span class="category">MPV</span>
+          <h3>Toyota Innova</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 7</li>
+            <li><i class="fa-solid fa-gear"></i> AT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Solar</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Rp600k/24h</span>
+              <span class="new-price">Rp700k<span>/12h</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+            <!-- Mobil 3: Fortuner -->
+      <div class="car-card" data-category="suv">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Toyota-Fortuner no Background.png" alt="Toyota Fortuner">
+        </div>
+        <div class="car-info">
+          <span class="category">PREMIUM SUV</span>
+          <h3>Toyota Fortuner GR</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 7</li>
+            <li><i class="fa-solid fa-gear"></i> AT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Solar</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Daily Only</span>
+              <span class="new-price">Rp1300k<span>/24h</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+            <!-- Mobil 4: Avanza -->
+      <div class="car-card" data-category="city car">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Avanza No Bg.png" alt="Toyota Avanza">
+        </div>
+        <div class="car-info">
+          <span class="category">CITY CAR</span>
+          <h3>Toyota Avanza TSS</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 7</li>
+            <li><i class="fa-solid fa-gear"></i> AT / MT </li>
+            <li><i class="fa-solid fa-gas-pump"></i> Bensin</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Rp350K/12H</span>
+              <span class="new-price">Rp450K<span>/24H</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Mobil 5: Xpander -->
+      <div class="car-card" data-category="mpv">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Xpander No Bg.png" alt="Mitsubisi Xpander">
+        </div>
+        <div class="car-info">
+          <span class="category">MPV</span>
+          <h3>Mitsubisi Xpander</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 7</li>
+            <li><i class="fa-solid fa-gear"></i> AT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Bensin</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Rp400K/12H</span>
+              <span class="new-price">Rp500K<span>/24H</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobil 6: Sigra -->
+      <div class="car-card" data-category="city car">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Sigra No Bg.png" alt="Daihatsu Sigra">
+        </div>
+        <div class="car-info">
+          <span class="category">CITY CAR</span>
+          <h3>Daihatsu Sigra</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 7</li>
+            <li><i class="fa-solid fa-gear"></i> AT / MT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Bensin</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Rp250K/12H</span>
+              <span class="new-price">Rp350K<span>/24H</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobil 7: Calya -->
+      <div class="car-card" data-category="city car">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/calya no bg.png" alt="Toyota Calya">
+        </div>
+        <div class="car-info">
+          <span class="category">CITY CAR</span>
+          <h3>Toyota Calya</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 7</li>
+            <li><i class="fa-solid fa-gear"></i> AT / MT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Bensin</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Rp250K/12H</span>
+              <span class="new-price">Rp350K<span>/24H</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobil 8: Pajero -->
+      <div class="car-card" data-category="suv">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Pajero No Bg.png" alt="Mitsubisi Pajero">
+        </div>
+        <div class="car-info">
+          <span class="category">PREMIUM SUV</span>
+          <h3>Mitsubisi Pajero</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 7</li>
+            <li><i class="fa-solid fa-gear"></i> AT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Solar</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Daily Only</span>
+              <span class="new-price">Rp1300k<span>/24h</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobil 7: Hiace -->
+      <div class="car-card" data-category="GROUP">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Toyota Hiace No Bg.png" alt="Toyota Hiace">
+        </div>
+        <div class="car-info">
+          <span class="category">GROUP</span>
+          <h3>Toyota Hiace</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 12</li>
+            <li><i class="fa-solid fa-music"></i> Full Karaoke</li>
+            <li><i class="fa-solid fa-gear"></i> AT / MT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Bensin</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Daily Only</span>
+              <span class="new-price">Rp1800K<span>/24H</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobil 7: Isuzu Elf -->
+      <div class="car-card" data-category="GROUP">
+        <div class="status-dot"></div>
+        <div class="img-box">
+          <img src="Image/Elf Long.png" alt="Isuzu Elf">
+        </div>
+        <div class="car-info">
+          <span class="category">GROUP</span>
+          <h3>Isuzu Elf</h3>
+          <ul class="specs">
+            <li><i class="fa-solid fa-user"></i> 19</li>
+            <li><i class="fa-solid fa-music"></i> Full Karaoke</li>
+            <li><i class="fa-solid fa-gear"></i> AT / MT</li>
+            <li><i class="fa-solid fa-gas-pump"></i> Bensin</li>
+          </ul>
+          <div class="price-row">
+            <div class="price-text">
+              <span class="old-price">Daily Only</span>
+              <span class="new-price">Rp2000K<span>/24H</span></span>
+            </div>
+            <a href="https://wa.me/6285311450721?text=Halo, saya ingin Bikin website rental mobil" target="_blank" class="btn-arrow">
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+<div class="view-all">
+      <a href="#armada" id="viewAllBtn">View All Vehicles <i class="fa-solid fa-chevron-down"></i></a>
+    </div>
+
+  </section>
+
+<section class="testimoni-premium fade-in" id="testimoni">
+    
+    <div class="testimoni-header">
+      <h2>Testimoni Pelanggan</h2>
+      <p>Apa kata mereka setelah rental mobil di A1 Rent Car.</p>
+    </div>
+    
+    <div class="testimoni-container">
+      <div class="testimoni-track">
+        
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Pengalaman sewa mobil di A1 car bener' memuaskan! Mobil datang tepat waktu, kondisi bersih, terawat, dan nyaman dipakai. Admin fast respon dan komunikatif dari awal sampai selesai."</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Nazwa Magriza</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card active-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Ngerental disini ga akan nyesel sih, unit rapih, wangi, siap dibawa jalan jauh. Respon admin cepet ga pake lama. Semoga kedepannya bisa nambah armada lagi ya 🤩"</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Daffa Ramdya Bz.</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Pelayanan di A1 RENT CAR sangat profesional, kendaraan dalam kondisi prima, dan proses administrasi berjalan lancar. Sangat puas dengan layanan yang diberikan. Terbaik 🤙"</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Xyrooo.</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Mobilnya nyaman bersih dan pelayanan nya cukup baik juga mobil di antar kerumah jugaa pokoknya jadi langganan deh."</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Rahman Arip</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Is the best pokoknya persyaratan ga ribet mobil nya pada bersih nyaman lagi."</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Syahrul Muharrom</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Pengalaman sewa mobil di A1 car bener' memuaskan! Mobil datang tepat waktu, kondisi bersih, terawat, dan nyaman dipakai. Admin fast respon dan komunikatif dari awal sampai selesai."</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Nazwa Magriza</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card active-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Ngerental disini ga akan nyesel sih, unit rapih, wangi, siap dibawa jalan jauh. Respon admin cepet ga pake lama. Semoga kedepannya bisa nambah armada lagi ya 🤩"</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Daffa Ramdya Bz.</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Pelayanan di A1 RENT CAR sangat profesional, kendaraan dalam kondisi prima, dan proses administrasi berjalan lancar. Sangat puas dengan layanan yang diberikan. Terbaik 🤙"</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Xyrooo.</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Mobilnya nyaman bersih dan pelayanan nya cukup baik juga mobil di antar kerumah jugaa pokoknya jadi langganan deh."</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Rahman Arip</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="review-text">"Is the best pokoknya persyaratan ga ribet mobil nya pada bersih nyaman lagi."</p>
+          <div class="user-profile">
+            <div class="user-icon"><i class="fa-regular fa-user"></i></div>
+            <div class="user-info">
+              <h4>Syahrul Muharrom</h4>
+              <span>GOOGLE REVIEW</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<section class="services fade-in" id="layanan">
+    <h2>Layanan Kami</h2>
+    
+    <div class="service-container">
+      
+      <div class="card">
+        <i class="fa-solid fa-car"></i>
+        <h3>Unit Bersih</h3>
+        <p>Setiap armada dirawat secara berkala dan dibersihkan luar dalam sebelum diserahkan kepada Anda.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-van-shuttle"></i>
+        <h3>Gratis Antar Jemput</h3>
+        <p>Layanan antar jemput armada gratis khusus untuk wilayah pusat Kota Tasikmalaya demi kenyamanan Anda.</p>
+      </div>
+
+      <div class="card">
+        <i class="fa-solid fa-headset"></i>
+        <h3>Fast Response</h3>
+        <p>Layanan pelanggan kami siap membantu Anda 24 jam untuk segala kebutuhan booking dan informasi.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Bagian FAQ / Syarat Sewa -->
+<section class="faq fade-in" id="faq">
+    <h2>Syarat & Ketentuan Sewa</h2>
+    <p class="faq-subtitle">Segala informasi yang perlu Anda ketahui sebelum melakukan pemesanan.</p>
+    
+    <div class="faq-container">
+      
+      <!-- Pertanyaan 1 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Apa saja syarat untuk sewa lepas kunci? 
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Untuk sewa lepas kunci, penyewa wajib melampirkan e-KTP asli, SIM A yang masih aktif, serta menitipkan jaminan berupa sepeda motor dan STNK atas nama pribadi saat pengambilan mobil.</p>
+        </div>
+      </div>
+
+      <!-- Pertanyaan 2 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Apakah bisa sewa mobil beserta supir (All In)? 
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Tentu bisa! Kami menyediakan layanan sewa All In (Mobil + Supir + BBM) untuk perjalanan dalam maupun luar kota agar Anda bisa duduk santai menikmati perjalanan.</p>
+        </div>
+      </div>
+
+      <!-- Pertanyaan 3 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Bagaimana jika terjadi keterlambatan pengembalian? 
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Keterlambatan pengembalian (Overtime) akan dikenakan biaya tambahan sebesar 10% dari harga sewa per hari untuk setiap jam keterlambatan. Jika lebih dari 6 jam, akan dihitung sewa 1 hari penuh.</p>
+        </div>
+      </div>
+
+      <!-- Pertanyaan 4 -->
+      <div class="faq-item">
+        <button class="faq-question">
+          Apakah ada layanan antar jemput mobil? 
+          <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="faq-answer">
+          <p>Ya, kami menyediakan layanan antar jemput armada gratis khusus untuk wilayah pusat Kota Tasikmalaya. Untuk area luar kota, akan disesuaikan dengan jarak tempuh.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+<section class="cta-premium fade-in">
+    <div class="cta-card">
+      <h2>Siap untuk Memulai Perjalanan?</h2>
+      <p>Jangan lewatkan armada terbaik kami. Booking sekarang untuk mendapatkan harga spesial dan layanan prioritas.</p>
+      
+      <a href="https://wa.me/6285311450721?text=Halo%20A1%20Rent%20Car,%20saya%20butuh%20mobil%20hari%20ini" target="_blank" class="btn-cta-premium">
+        <i class="fa-brands fa-whatsapp"></i> Booking via WhatsApp
+      </a>
+    </div>
+  </section>
+
+<footer class="footer-premium" id="kontak">
+    <div class="footer-container">
+      
+<!-- Kolom 1: Deskripsi -->
+      <div class="footer-col">
+        <!-- Tambahan tag img untuk logo -->
+        <img src="#" alt="Logo Rental" class="footer-logo-premium">
+        
+        <h3>Name Rental</h3>
+        <p>Berkendara dengan "Name Rental" adalah pengalaman yang lebih dari sekadar perjalanan.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Links</h3>
+        <ul>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#armada">Fleet Catalog</a></li>
+          <li><a href="#">Corporate Bookings</a></li>
+          <li><a href="#">Location Map</a></li>
+        </ul>
+      </div>
+
+<!-- Kolom 3: Kontak dengan ikon kecil -->
+      <div class="footer-col">
+        <h3>Hubungi Kami</h3>
+        <ul>
+          <li><a href="https://wa.me/6285311450721" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+          <li><a href="tel:+6285311450721"><i class="fa-solid fa-phone"></i> Telepon</a></li>
+          <li><a href="https://www.instagram.com/jayyrijal_?igsh=Y2dxazNmZjc1NGZh" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+          <li><a href="https://www.tiktok.com/@jayyyrijal?_r=1&_t=ZS-96s3UwbCPOi" target="_blank"><i class="fa-brands fa-tiktok"></i> TikTok</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Garasi Kami</h3>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3580.7216754274123!2d108.21579967454753!3d-7.373361872566778!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f57881e7fc6d9%3A0x43079992177ab3cb!2sA1%20RENT%20CAR%20Tasikmalaya%20tour%20%26%20travel!5e1!3m2!1sid!2sid!4v1779521276590!5m2!1sid!2sid" width="100%" height="100" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+    </div>
+  </footer>
+
+  <div class="footer-bottom-premium">
+    <p>© 2026 Name Rental . All rights reserved.</p>
+  </div>
+
+  <a href="https://wa.me/6285311450721?text=Halo%20A1%20Rent%20Car,%20saya%20mau%20tanya%20harga%20sewa%20mobil" class="wa-float-premium" target="_blank">
+    <i class="fa-solid fa-message"></i> 
+  </a>
+    <!-- Membungkus teks agar bisa disembunyikan di HP -->
+    <span class="wa-text">Tanya Harga? Chat Sekarang</span>
+  </a>
+
+  <script src="Script-prem.js"></script>
+</body>
+</html>

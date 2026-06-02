@@ -1,0 +1,1010 @@
+/* =======================================================
+   TEMA PREMIUM DARK NEON
+   File: style-premium.css
+======================================================= */
+
+/* 1. IMPORT FONT MODERN (Gaya tebal dan tegas) */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap');
+
+/* 2. RESET & BASE (Permanen Gelap) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Montserrat', sans-serif;
+}
+
+body {
+  background-color: #0b0f19; /* Latar belakang hitam kebiruan gelap */
+  color: #ffffff;
+}
+
+/* =======================
+   3. NAVBAR MEWAH
+======================== */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 8%;
+  background-color: #121826; /* Abu-abu sangat gelap */
+  border-bottom: 1px solid #1f2937; /* Garis pembatas tipis di bawah menu */
+/* TAMBAHKAN 3 BARIS INI BRAY */
+  position: sticky;
+  top: 0;
+  z-index: 9999; /* Biar navbar selalu di lapisan paling atas dan nggak ketimpa foto mobil */
+}
+/* Memanipulasi Logo tanpa mengubah HTML */
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 24px;
+  font-weight: 900;
+  color: #00ff66; /* Warna Hijau Neon khas referensi */
+  margin-right: auto;
+}
+
+.logo img {
+  display: none; /* Menyembunyikan logo gambar bawaan agar fokus ke teks murni */
+}
+
+/* Supaya ada ikon mobil pengganti di sebelah teks seperti referensi */
+.logo::before {
+  content: '🚘'; 
+  margin-right: 10px;
+  font-size: 28px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  order: 1;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-menu a {
+  color: #9ca3af; /* Warna teks menu abu-abu redup */
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  transition: 0.3s;
+  padding-bottom: 5px;
+}
+
+/* Efek garis bawah hijau saat disentuh mouse */
+.nav-menu a:hover {
+  color: #00ff66;
+  border-bottom: 2px solid #00ff66;
+}
+
+.nav-controls {
+  display: flex;
+  align-items: center;
+  order: 2;
+  margin-left: 30px;
+}
+
+#darkBtn {
+  display: none; /* Tombol Dark Mode dihilangkan karena tema sudah permanen gelap */
+}
+
+/* =======================
+   4. SECTION 1: HERO HOME
+======================== */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 8%;
+  /* Efek cahaya hijau memancar redup dari arah kanan (tempat mobil berada) */
+  background: radial-gradient(circle at 80% 50%, rgba(0, 255, 102, 0.08) 0%, #0b0f19 50%);
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 650px;
+}
+
+.hero-text h1 {
+  font-size: 58px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 25px;
+  letter-spacing: -1px; /* Jarak huruf dirapatkan agar lebih solid */
+}
+
+/* Mengubah list fitur bawaan HTML jadi seperti paragraf bersambung */
+.hero-features {
+  list-style: none;
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hero-features li {
+  color: #cbd5e1;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+/* Desain Tombol Kotak Tegas */
+.btn-hero {
+  display: inline-block;
+  background: #00ff66;
+  color: #000000; /* Teks hitam */
+  padding: 16px 36px;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 4px; /* Sudut kotak hampir lancip */
+  transition: 0.3s;
+}
+
+.btn-hero:hover {
+  background: #00cc52;
+  box-shadow: 0 0 20px rgba(0, 255, 102, 0.4); /* Efek menyala (Glow) saat disentuh */
+  transform: translateY(-3px);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 30px;
+  margin-top: 40px;
+  color: #64748b;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.hero-slider {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.hero-slider img {
+  width: 100%;
+  max-width: 700px;
+  /* Membuat bayangan jatuh di bawah mobil agar terlihat menyatu dengan kegelapan */
+  filter: drop-shadow(0 30px 40px rgba(0,0,0,0.9)); 
+}
+
+/* =======================
+   5. SECTION 2: FITUR / LAYANAN
+======================== */
+.services {
+  padding: 80px 8%;
+  background-color: #0b0f19; /* Mengikuti warna background dasar */
+  border-top: 1px solid #1f2937; /* Garis pembatas tipis di atas */
+  border-bottom: 1px solid #1f2937; /* Garis pembatas tipis di bawah */
+}
+
+/* Sembunyikan judul h2 agar persis seperti gambar referensimu */
+.services h2 {
+  display: none; 
+}
+
+.service-container {
+  display: flex;
+  gap: 25px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+/* Desain Kotak Utama */
+.card {
+  flex: 1;
+  min-width: 280px;
+  background-color: #121826; /* Warna abu-abu sangat gelap */
+  padding: 35px 30px;
+  border-radius: 12px;
+  border: 1px solid #1f2937; /* Garis outline tipis */
+  text-align: left; /* Teks diratakan ke kiri */
+  transition: 0.3s;
+}
+
+/* KUNCI DESAIN: Kotak tengah diberi garis hijau di atasnya */
+.card:nth-child(2) {
+  border-top: 2px solid #00ff66;
+  background-color: #161f2e; /* Warnanya sedikit lebih terang dari yang lain */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Trik CSS: Membuat kotak kecil untuk membungkus Ikon tanpa ngedit HTML */
+.card i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  background-color: #0d1e15; /* Background kotak ikon hijau super gelap */
+  color: #00ff66; /* Warna ikon neon */
+  font-size: 18px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  border: 1px solid #143320; /* Border samar pada kotak ikon */
+}
+
+.card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.card p {
+  font-size: 14px;
+  color: #9ca3af; /* Teks paragraf warna abu-abu redup */
+  line-height: 1.6;
+}
+
+/* =======================
+   6. SECTION 3: ARMADA KAMI (PREMIUM CARD)
+======================== */
+.armada {
+  padding: 80px 8%;
+  background-color: #0b0f19; /* Latar belakang hitam */
+}
+
+/* Header & Filter Area */
+.armada-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.armada-title {
+  text-align: left;
+}
+
+.armada-title h2 {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.armada-title p {
+  color: #9ca3af;
+  font-size: 15px;
+}
+
+.armada-filter {
+  display: flex;
+  background-color: #121826;
+  border-radius: 8px;
+  padding: 5px;
+  border: 1px solid #1f2937;
+}
+
+.armada-filter button {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.armada-filter button:hover {
+  color: #ffffff;
+}
+
+.armada-filter button.active {
+  background-color: #0d1e15;
+  color: #00ff66;
+}
+
+/* Container Mobil */
+.car-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+/* Desain Kartu Mobil */
+.car-card {
+  background-color: #121826;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 20px;
+  position: relative;
+  transition: 0.3s;
+  text-align: left;
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  border-color: #00ff66;
+  box-shadow: 0 10px 30px rgba(0, 255, 102, 0.05);
+}
+
+/* Titik Status (Online/Tersedia) */
+.status-dot {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  width: 10px;
+  height: 10px;
+  background-color: #00ff66;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(0, 255, 102, 0.5);
+  z-index: 2;
+}
+.status-dot.offline {
+  background-color: #4b5563; /* Warna abu-abu jika sedang disewa */
+  box-shadow: none;
+}
+
+/* Kotak Gambar */
+.img-box {
+  background: radial-gradient(circle, #1f2937 0%, #121826 70%);
+  border-radius: 8px;
+  padding: 30px 20px;
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.img-box img {
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  transition: 0.5s;
+}
+
+.car-card:hover .img-box img {
+  transform: scale(1.1);
+}
+
+/* Info Mobil */
+.category {
+  font-size: 10px;
+  color: #9ca3af;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
+
+.car-info h3 {
+  font-size: 22px;
+  color: #ffffff;
+  margin: 5px 0 15px;
+}
+
+/* Spesifikasi (Ikon sejajar) */
+.specs {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  margin-bottom: 30px;
+}
+
+.specs li {
+  font-size: 12px;
+  color: #cbd5e1;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.specs li i {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Harga & Tombol */
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.price-text {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.old-price {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.new-price {
+  font-size: 18px;
+  color: #00ff66;
+  font-weight: 900;
+}
+
+.new-price span {
+  font-size: 12px;
+  color: #ffffff;
+  font-weight: 400;
+}
+
+/* Tombol Kotak Panah Hijau */
+.btn-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: #0d1e15;
+  color: #00ff66;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn-arrow:hover {
+  background-color: #00ff66;
+  color: #000000;
+}
+
+/* Tombol View All */
+.view-all {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.view-all a {
+  color: #00ff66;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.view-all a:hover {
+  color: #ffffff;
+}
+
+/* Responsive agar header menyesuaikan di HP */
+@media (max-width: 768px) {
+  .armada-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =======================
+   7. SECTION FAQ / SYARAT SEWA (PREMIUM)
+======================== */
+.faq {
+  padding: 80px 8%;
+  background-color: #0b0f19; /* Latar belakang hitam kebiruan rata dengan section lain */
+  border-top: 1px solid #1f2937; /* Garis pembatas atas */
+}
+
+.faq h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+/* Desain Subtitle baru */
+.faq-subtitle {
+  text-align: center;
+  color: #9ca3af;
+  font-size: 15px;
+  margin-bottom: 40px;
+}
+
+.faq-container {
+  max-width: 800px; /* Lebar dibatasi agar nyaman dibaca */
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Desain Kotak Pertanyaan */
+.faq-item {
+  background-color: #121826;
+  border: 1px solid #1f2937;
+  border-radius: 8px; /* Ujung sedikit membulat seperti di gambar */
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.faq-question {
+  width: 100%;
+  text-align: left;
+  padding: 20px 25px;
+  font-size: 16px;
+  font-weight: 700;
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #e2e8f0; /* Teks putih agak redup */
+  transition: 0.3s;
+}
+
+.faq-question:hover {
+  color: #00ff66; /* Berubah hijau neon saat disentuh */
+}
+
+.faq-question i {
+  transition: transform 0.4s ease;
+  color: #9ca3af;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.4s ease;
+}
+
+.faq-answer p {
+  padding: 0 25px 25px; /* Spasi di kiri, kanan, bawah agar sejajar judul */
+  color: #9ca3af;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =======================================
+   Saat Accordion Terbuka (Active State)
+======================================== */
+/* Kotaknya menyala hijau tipis di pinggirnya */
+.faq-item.active {
+  border-color: #00ff66; 
+  box-shadow: 0 0 15px rgba(0, 255, 102, 0.05);
+}
+
+.faq-item.active .faq-question {
+  color: #ffffff; /* Judul jadi putih terang saat dibaca */
+}
+
+/* Panah berputar ke atas dan jadi hijau */
+.faq-item.active .faq-question i {
+  transform: rotate(180deg);
+  color: #00ff66;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 200px;
+}
+
+/* =======================
+   8. FOOTER PREMIUM
+======================== */
+.footer-premium {
+  background-color: #0b0f19; /* Mengikuti warna tema gelap */
+  padding: 80px 8% 40px;
+  border-top: 1px solid #1f2937;
+}
+
+.footer-premium .footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 40px;
+}
+
+.footer-col h3 {
+  color: #ffffff;
+  font-size: 18px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+/* Pengaturan Logo di Footer Premium */
+.footer-logo-premium {
+  width: 120px; /* Ukuran logo, silakan ubah angkanya kalau dirasa kurang besar/kecil */
+  height: auto;
+  margin-bottom: 25px; /* Memberikan jarak agar tulisan "A1 Rent Car" terdorong ke bawah */
+  display: block;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #9ca3af; /* Abu-abu redup */
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  margin-bottom: 15px;
+}
+
+.footer-col ul li a {
+  color: #9ca3af;
+  text-decoration: none;
+  font-size: 14px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-col ul li a:hover {
+  color: #00ff66; /* Berubah hijau neon saat disentuh */
+}
+
+/* COPYRIGHT BAR */
+.footer-bottom-premium {
+  background-color: #070a10; /* Sedikit lebih gelap dari footer */
+  color: #64748b;
+  padding: 25px 8%;
+  font-size: 12px;
+  border-top: 1px solid #1f2937;
+}
+
+/* =======================
+   9. TOMBOL WA KOTAK MELAYANG
+======================== */
+.wa-float-premium {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #00ff66;
+  color: #0b0f19; /* Ikon warna hitam kebiruan */
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px; /* Membuat sudutnya melengkung sedikit (kotak) */
+  font-size: 22px;
+  text-decoration: none;
+  box-shadow: 0 10px 20px rgba(0, 255, 102, 0.2);
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.wa-float-premium:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 25px rgba(0, 255, 102, 0.4);
+  background-color: #00cc52;
+}
+
+/* =======================
+   10. TESTIMONI PREMIUM
+======================== */
+.testimoni-premium {
+  padding: 80px 8%;
+  background-color: #0b0f19; /* Latar gelap menyesuaikan tema */
+  text-align: center;
+  border-top: 1px solid #1f2937;
+}
+
+.testimoni-header h2 {
+  font-size: 32px;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.testimoni-header p {
+  color: #9ca3af;
+  font-size: 15px;
+  margin-bottom: 50px;
+}
+
+/* Pembungkus Efek Kabur (Fading Edges) di Kiri & Kanan */
+.testimoni-container {
+  display: flex;
+  overflow: hidden;
+  width: 100%;
+  padding: 10px 0;
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+/* Jalur Kereta Animasi */
+.testimoni-track {
+  display: flex;
+  gap: 25px;
+  /* Animasi ini digerakkan oleh CSS, tidak butuh JavaScript */
+  animation: scrollPremium 20s linear infinite;
+}
+
+/* Berhenti bergerak jika disentuh mouse */
+.testimoni-container:hover .testimoni-track {
+  animation-play-state: paused;
+}
+
+@keyframes scrollPremium {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(calc(-50% - 12.5px)); } 
+}
+
+/* Desain Kotak Testimoni */
+.testimoni-card {
+  width: 350px;
+  flex: 0 0 auto;
+  background-color: #121826;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: left;
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Garis Hijau di Atas (Sesuai Referensi) */
+.testimoni-card:hover, .testimoni-card.active-card {
+  border-top: 2px solid #00ff66;
+  background-color: #161f2e;
+}
+
+.testimoni-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* Bintang Kuning/Hijau */
+.stars {
+  color: #00ff66;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+/* Teks Miring (Italic) */
+.review-text {
+  color: #cbd5e1;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  flex-grow: 1; /* Mendorong profil otomatis ke bagian paling bawah */
+}
+
+/* Profil User (Ikon Kotak) */
+.user-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.user-icon {
+  width: 45px;
+  height: 45px;
+  background-color: #0d1e15; /* Hijau super gelap */
+  color: #00ff66; /* Ikon neon */
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+  border: 1px solid #143320;
+}
+
+.user-info h4 {
+  color: #ffffff;
+  font-size: 16px;
+  margin-bottom: 3px;
+}
+
+.user-info span {
+  color: #64748b; /* Abu-abu redup */
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* =======================
+   11. CALL TO ACTION (CTA) PREMIUM
+======================== */
+.cta-premium {
+  padding: 80px 8%;
+  background-color: #0b0f19; /* Latar gelap menyesuaikan tema */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Kotak CTA Utama */
+.cta-card {
+  background-color: #121826;
+  border: 1px solid #1f2937;
+  border-top: 2px solid #00ff66; /* Aksen garis hijau khas tema premium */
+  border-radius: 16px;
+  padding: 60px 40px;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  transition: 0.3s;
+}
+
+.cta-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0, 255, 102, 0.05); /* Cahaya hijau samar saat di-hover */
+  border-color: #00ff66;
+}
+
+.cta-card h2 {
+  font-size: 28px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.cta-card p {
+  color: #9ca3af;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Tombol WA Kotak Premium */
+.btn-cta-premium {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #00ff66;
+  color: #000000;
+  padding: 16px 32px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 8px; /* Ujung tombol sedikit mengotak */
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-cta-premium:hover {
+  background-color: #00cc52;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 255, 102, 0.3); /* Cahaya hijau menyala pada tombol */
+}
+
+/* Responsive CTA */
+@media (max-width: 768px) {
+  .cta-card {
+    padding: 40px 20px;
+  }
+  .cta-card h2 {
+    font-size: 24px;
+  }
+}
+
+/* Class untuk menyembunyikan mobil saat difilter */
+.car-card.hide {
+  display: none;
+}
+
+/* Sembunyikan tombol hamburger saat di layar PC/Laptop */
+.hamburger-btn {
+  display: none;
+}
+
+/* =======================================
+   12. RESPONSIVE DESIGN & HAMBURGER MENU
+======================================= */
+@media (max-width: 768px) { /* Kurung buka untuk SELURUH mode HP */
+
+  /* 1. Navbar menjadi sebaris: Logo Kiri, Hamburger Kanan */
+  nav {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center; 
+    padding: 20px 5%;
+/* UBAH BAGIAN INI BRAY */
+    position: sticky; 
+    top: 0;
+    z-index: 9999;
+  }
+  .logo {
+    font-size: 20px;
+    margin-right: auto;
+  }
+
+  /* 2. Desain Tombol Hamburger Premium */
+  .hamburger-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0d1e15;
+    color: #00ff66;
+    border: 1px solid #143320;
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+    z-index: 1000;
+  }
+
+  .hamburger-btn:hover {
+    background: #00ff66;
+    color: #000;
+  }
+
+  /* 3. Update efek "Kesedot" agar menembus ke depan */
+  .nav-right {
+    position: absolute;
+    top: 90px; 
+    left: 5%;
+    right: 5%;
+    background-color: #121826;
+    border: 1px solid #1f2937;
+    border-radius: 12px;
+    padding: 25px;
+    display: flex; 
+    flex-direction: column;
+    box-shadow: 0 30px 50px rgba(0,0,0,0.9);
+    
+    /* Animasi Kesedot */
+    transform: translateY(-30px) scale(0.95);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55); 
+    z-index: 9999 !important; 
+  } /* <-- Tadi kurung tutup ini hilang bray! */
+
+  /* Saat menu aktif (Terbuka) */
+  .nav-right.active {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+    visibility: visible;
+    border-bottom: 3px solid #00ff66;
+  }
+
+  /* Susunan Menu di dalam kotak */
+  .nav-menu {
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .nav-menu a {
+    font-size: 16px;
+    width: 100%;
+    text-align: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #1f2937;
+  }
+
+  .nav-menu a:last-child {
+    border-bottom: none;
+  }
+
+  .nav-controls {
+    margin-left: 0;
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* (Kode rapikan Beranda & Layanan yang tadi kita buat) */
+  .hero { flex-direction: column; text-align: center; padding: 40px 5%; min-height: auto; }
+  .hero-text { max-width: 100%; }
+  .hero-text h1 { font-size: 36px; margin-bottom: 15px; }
+  .hero-slider { margin-top: 40px; justify-content: center; }
+  .services { padding: 50px 5%; }
+  .service-container { flex-direction: column; }
+
+} /* <-- Kurung tutup terakhir untuk mematikan @media */
